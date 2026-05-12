@@ -1,0 +1,49 @@
+# ── Dataset & model (too large / binary) ─────────────────────
+project/data/
+project/cat_dog_model.keras
+*.keras
+*.h5
+
+# ── Personal photos ───────────────────────────────────────────
+project/my_cats/
+
+# ── Generated outputs ─────────────────────────────────────────
+project/training_curves.png
+*.png
+!project/templates/**/*.png
+
+# ── Flask uploads (if you add file-saving later) ──────────────
+project/uploads/
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ──────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Jupyter ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Environment / secrets ─────────────────────────────────────
+.env
+.env.*
+*.env
+
+# ── IDE ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── OS ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
